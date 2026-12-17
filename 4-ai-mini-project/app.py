@@ -8,7 +8,7 @@ from dotenv import load_dotenv
 from groq import AuthenticationError, Groq, RateLimitError
 
 MODEL = "openai/gpt-oss-20b"
-SAMPLE_PATH = "data/paper_abstracts.csv"
+SAMPLE_PATH = os.path.join(os.path.dirname(__file__), "data", "paper_abstracts.csv")
 REQUIRED = ["paper_id", "title", "year", "venue", "abstract", "keywords"]
 BATCH_SIZE = 5
 MAX_ABSTRACT_WORDS = 350
